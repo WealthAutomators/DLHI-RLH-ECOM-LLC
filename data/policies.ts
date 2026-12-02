@@ -20,8 +20,8 @@ const privacyContact = company.email
   : "using the contact form on our website";
 
 const privacyInquiry = company.email
-  ? `contact us at ${company.email} or write to`
-  : "write to";
+  ? `contact us at ${company.email}`
+  : "use the contact form on our website";
 
 export const faqItems = [
   {
@@ -225,7 +225,7 @@ export const privacyPolicy = {
     },
     {
       title: "Contact",
-      content: `For privacy-related inquiries, ${privacyInquiry}: ${company.name}, ${company.address.street}, ${company.address.city}, ${company.address.state} ${company.address.zip}.`,
+      content: `For privacy-related inquiries, ${privacyInquiry}.`,
     },
   ],
 };
@@ -262,7 +262,7 @@ export const termsPolicy = {
     {
       title: "Governing Law",
       content:
-        "These terms are governed by the laws of the State of Florida, United States. Any disputes shall be resolved in the courts of Palm Beach County, Florida.",
+        "These terms are governed by the laws of the State of Florida, United States. Any disputes shall be resolved in the courts of Florida.",
     },
   ],
 };

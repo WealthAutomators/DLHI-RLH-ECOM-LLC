@@ -93,11 +93,6 @@ export function Footer() {
             </h3>
             <ul className="space-y-2.5 text-sm text-white/60">
               <li className="font-medium text-white/80">{company.name}</li>
-              <li>
-                {company.address.street}
-                <br />
-                {company.address.city}, {company.address.state} {company.address.zip}
-              </li>
               {company.email ? (
                 <li>
                   <a href={`mailto:${company.email}`} className="transition-colors hover:text-white">

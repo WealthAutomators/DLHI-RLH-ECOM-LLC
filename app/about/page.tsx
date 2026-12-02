@@ -27,7 +27,7 @@ export default function AboutPage() {
           <PageSection title="Our Story">
             <p>
               DLHI RLH ECOM LLC was founded around a simple idea: modern living should feel
-              beautifully simple. From Delray Beach, Florida, we curate a coastal-modern marketplace
+              beautifully simple. We curate a coastal-modern marketplace
               of thoughtfully selected products for home, work, and everyday life.
             </p>
             <p className="mt-4">

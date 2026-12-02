@@ -6,13 +6,6 @@ export const company = {
     "DLHI RLH ECOM LLC is a modern coastal marketplace offering thoughtfully selected products for home, work, and everyday life — curated for comfort, style, and simplicity.",
   /** No company email provided — omit from contact/SEO surfaces. */
   email: undefined as string | undefined,
-  address: {
-    street: "5682 ASPEN RIDGE CIR",
-    city: "DELRAY BEACH",
-    state: "FL",
-    zip: "33484",
-    country: "United States",
-  },
   social: {
     instagram: "https://instagram.com/dlhirlhecom",
     facebook: "https://facebook.com/dlhirlhecom",
