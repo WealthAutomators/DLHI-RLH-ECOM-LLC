@@ -6,7 +6,7 @@ export const testimonials: Testimonial[] = [
     name: "Maya Ellison",
     rating: 5,
     text: "Five stars for the Modular Floating Wall Organizer. Great build quality, and features like the indoor entryway ready work exactly as promised.",
-    location: "Delray Beach, FL",
+    location: "Austin, TX",
   },
   {
     id: "2",
